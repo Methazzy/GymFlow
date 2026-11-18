@@ -1,4 +1,4 @@
-Analasi de pagina web de "FibraMax"
+Analasi de pagina web de "FibraMax" ( https://fibra-max.com/ )
 
 Puntos fuertes
 1. Diseño moderno y atractivo: La identidad visual deportiva y el lema «Tu siguiente nivel» transmiten una imagen profesional y reconocible.
@@ -15,7 +15,7 @@ Com reserves (o reservaries) una classe o una pista?
 -De forma online, donde se vea un boton en verde que ponga reservas
 
 Què et fa perdre temps o t'empipa quan ho fas?
--Que haya mucho menó o que directamente vaya mal
+-Que haya mucho menú o que directamente vaya mal
 
 Amb quin dispositiu i en quin moment del dia ho fas?
 -Telefono para ser mas rapido y unas horas antes de la reserva  14-15
